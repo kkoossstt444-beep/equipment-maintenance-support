@@ -61,3 +61,14 @@ def test_levels():
     assert level(0, edges) == LEVELS[0]
     assert level(2.5, edges) == LEVELS[2]
     assert level(10, edges) == LEVELS[-1]
+
+
+def test_tickets_db(tmp_path):
+    from src import db
+    path = tmp_path / "t.db"
+    tid = db.add_ticket("Верстат-01", "Високий", "перевірка", risk=0.9, anomaly=True,
+                        readings={"torque": 60.0}, path=path)
+    db.set_status(tid, "В роботі", path=path)
+    rows = db.list_tickets(path=path)
+    assert len(rows) == 1 and rows[0]["status"] == "В роботі" and rows[0]["anomaly"] == 1
+    assert db.list_tickets("Нова", path=path) == []
