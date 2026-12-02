@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Артефакти навчання (відтворюються командою python -m src.pipeline)
+models/*
+!models/.gitkeep
+
+# Локальна база заявок
+*.db
+
+# Архіви / IDE
+dist/
+*.zip
+.vscode/
+.idea/
+.streamlit/secrets.toml

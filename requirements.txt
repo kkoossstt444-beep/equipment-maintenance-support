@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+mlxtend>=0.23
+streamlit>=1.38
+joblib>=1.4
