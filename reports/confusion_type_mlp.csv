@@ -1,0 +1,6 @@
+﻿,pred: No Failure,pred: Heat Dissipation Failure,pred: Overstrain Failure,pred: Power Failure,pred: Tool Wear Failure
+true: No Failure,1911,4,3,2,9
+true: Heat Dissipation Failure,5,18,0,0,0
+true: Overstrain Failure,2,0,14,0,0
+true: Power Failure,4,0,2,12,0
+true: Tool Wear Failure,9,0,0,0,0

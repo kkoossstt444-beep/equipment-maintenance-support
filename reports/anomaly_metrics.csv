@@ -1,0 +1,2 @@
+﻿threshold_mse,percentile,anomaly_rate_normal,anomaly_rate_failures,n_normal,n_failures
+0.54338,99,0.0093,0.1364,1929,66

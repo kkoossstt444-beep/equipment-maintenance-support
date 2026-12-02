@@ -1,0 +1,5 @@
+﻿task,model,params,threshold,macro_f1,failure_recall,failure_precision,false_alarm_rate,type_accuracy_on_failures
+Target,DecisionTree,"max_depth=4, class_weight=sqrt, поріг",0.06,0.9399,0.8636,0.9048,0.0031,
+Target,MLP,"(64, 32), поріг",0.28,0.8433,0.697,0.697,0.0104,
+Failure Type,DecisionTree,"max_depth=12, class_weight=balanced",,0.7908,0.9545,0.3938,0.0503,0.9545
+Failure Type,MLP,"(64, 32), oversampling",,0.668,0.697,0.7188,0.0093,0.6667
